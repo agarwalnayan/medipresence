@@ -46,7 +46,7 @@ export default function PharmacyAbout() {
         </div>
       </section>
 
-      <main className="flex-grow">
+      <div className="flex-grow">
         {/* Pharmacy profile */}
         <section className="border-b border-border bg-background py-16">
           <div className="container">
@@ -148,7 +148,7 @@ export default function PharmacyAbout() {
             </div>
           </div>
         </section>
-      </main>
+      </div>
 
       <section id="contact" className="scroll-mt-20 border-t border-border bg-background py-16">
         <div className="container">

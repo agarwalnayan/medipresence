@@ -134,7 +134,7 @@ export default function PharmacyCatalogue() {
         </div>
       </section>
 
-      <main className="flex-grow">
+      <div className="flex-grow">
         <div className="container py-8">
           {/* Filters bar */}
           <div className="mb-8 flex flex-col gap-4 md:flex-row md:items-center">
@@ -235,7 +235,7 @@ export default function PharmacyCatalogue() {
             prescription-only medicines are dispensed in store only.
           </p>
         </div>
-      </main>
+      </div>
 
       {/* Store info strip */}
       <section className="border-t border-border bg-secondary py-8">

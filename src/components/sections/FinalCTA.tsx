@@ -22,16 +22,9 @@ export function FinalCTA() {
               <Button
                 size="lg"
                 className="w-auto text-primary-foreground"
-                onClick={() => navigate("/setup")}
-              >
-                Create Your Healthcare Website <ArrowRight className="ml-2 h-4 w-4" />
-              </Button>
-              <Button
-                size="lg"
-                className="w-auto text-primary-foreground"
                 onClick={() => navigate("/build")}
               >
-                Build Your Website <ArrowRight className="ml-2 h-4 w-4" />
+                Create Your Healthcare Website <ArrowRight className="ml-2 h-4 w-4" />
               </Button>
               <Button
                 variant="outline"

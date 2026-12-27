@@ -73,7 +73,12 @@ export function Footer() {
               <li className="flex items-start gap-3">
                 <Phone className="h-4 w-4 mt-0.5 shrink-0 text-primary" />
                 <p className="leading-relaxed max-w-[200px]">
-                  <a href={`${CONTACT.waBaseUrl}/${CONTACT.whatsappNumber.replace(/^\+/, "")}`} className="text-primary hover:text-foreground transition-colors">
+                  <a
+                    href={`${CONTACT.waBaseUrl}/${CONTACT.whatsappNumber.replace(/^\+/, "")}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-primary hover:text-foreground transition-colors"
+                  >
                     WhatsApp: {CONTACT.whatsappNumber}
                   </a>
                 </p>
@@ -82,13 +87,13 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="container border-t border-border py-8 md:py-10">
-          <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-muted-foreground">
-            <p>
+        <div className="border-t border-border py-8 md:py-10">
+          <div className="flex flex-col gap-4 text-xs text-muted-foreground md:flex-row md:items-start md:justify-between">
+            <p className="leading-relaxed md:max-w-xs">
               {SITE.name} is a frontend demonstration platform for independent
               healthcare businesses in India.
             </p>
-            <p className="leading-none">{DISCLAIMER}</p>
+            <p className="leading-relaxed md:max-w-2xl md:text-right">{DISCLAIMER}</p>
           </div>
         </div>
       </div>

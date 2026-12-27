@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import { X, ListChecks } from "lucide-react";
 import { useCart } from "./CartContext";
@@ -6,11 +7,20 @@ import { useDemoSite } from "../../context/DemoSiteContext";
 
 export function CartDrawer() {
   const { basePath } = useDemoSite();
-  const { items, removeItem, setQuantity, itemCount, closeCart, clearCart } = useCart();
+  const { items, removeItem, setQuantity, itemCount, isOpen, closeCart, clearCart } = useCart();
 
   const productById = (id: string) => PRODUCTS.find((p) => p.id === id);
 
-  if (!items.length) return null;
+  useEffect(() => {
+    if (!isOpen) return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") closeCart();
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [isOpen, closeCart]);
+
+  if (!isOpen || !items.length) return null;
 
   return (
     <div

@@ -11,8 +11,8 @@ export default function NotFound() {
   return (
     <div className="flex items-center justify-center px-6 py-20">
       <div className="max-w-md text-center">
-        <div className="text-primary font-mono text-6xl font-bold mb-6">404</div>
-        <h2 className="mb-4 text-2xl font-bold text-foreground">Page not found</h2>
+        <div className="text-primary font-mono text-6xl font-bold mb-6" aria-hidden="true">404</div>
+        <h1 className="mb-4 text-2xl font-bold text-foreground">Page not found</h1>
         <p className="mb-8 text-muted-foreground">
           The page you're looking for doesn't exist.
         </p>

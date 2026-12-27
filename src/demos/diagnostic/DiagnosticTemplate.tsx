@@ -195,8 +195,10 @@ export default function DiagnosticTemplate() {
           <ul className="grid gap-5 md:grid-cols-2">
             {DIAGNOSTIC_SERVICES.map((service) => (
               <li key={service.id} className="flex h-full flex-col rounded-xl border border-border bg-white p-6 shadow-sm">
-                <div className="flex items-start justify-between gap-3">
-                  <h3 className="text-base font-semibold text-foreground">{service.name}</h3>
+                <div className="flex flex-wrap items-start justify-between gap-3">
+                  <h3 className="min-w-0 break-words text-base font-semibold text-foreground">
+                    {service.name}
+                  </h3>
                   <span className="shrink-0 rounded-full border border-border bg-secondary px-2.5 py-1 text-[11px] font-medium text-secondary-foreground">
                     {service.modality}
                   </span>

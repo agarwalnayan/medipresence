@@ -409,6 +409,9 @@ function RequirementGroup({
           const moduleDefinition = item.websiteModule
             ? MODULE_DEFINITIONS[item.websiteModule as ModuleId]
             : undefined;
+          const moduleIsEnabled = moduleDefinition
+            ? config.modules.includes(moduleDefinition.id)
+            : false;
           return (
             <li key={item.id}>
               <article className="rounded-lg border border-border bg-white p-5 shadow-sm md:p-6">
@@ -429,7 +432,7 @@ function RequirementGroup({
                   <span className="rounded-full border border-border bg-secondary px-2.5 py-1 font-medium text-secondary-foreground">
                     {AUDIENCE_LABEL[item.audience]}
                   </span>
-                  {moduleDefinition && (
+                  {moduleDefinition && moduleIsEnabled && (
                     <Link
                       to={modulePreviewLink(config, moduleDefinition.id, stateSlug)}
                       className="rounded-full border border-primary/30 bg-primary/5 px-2.5 py-1 font-medium text-primary hover:underline"
